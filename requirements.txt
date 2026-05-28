@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+torch
+transformers
+pydantic
+accelerate
+sentencepiece
+safetensors
+pandas
+numpy
+scikit-learn
